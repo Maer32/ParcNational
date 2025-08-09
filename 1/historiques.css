@@ -1,0 +1,19 @@
+@font-face {
+    font-family: font;
+    src: url(Font/Poppins.ttf);
+}
+* {
+    font-family: font;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+}
+body {
+    position: relative;
+   
+}
+.div2 {
+    
+
+}

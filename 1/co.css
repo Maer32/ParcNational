@@ -1,0 +1,156 @@
+/* page de connexion */
+
+@font-face {
+    font-family: font;
+    src: url(Font/Poppins.ttf);
+}
+* {
+    font-family: font;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+}
+:root {
+    --vert:rgb(0, 193, 0);
+}
+body {
+    position: fixed;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.co1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    z-index: -1;
+}
+.co1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.co2 {
+    background: rgb(255, 255, 255, .8);
+    backdrop-filter: blur(3px);
+    height: 80%;
+    width: 80%;
+    border-radius: 20px 0;
+    display: grid;
+    grid-template-columns: 400px auto;
+    overflow: hidden;
+}
+.co21 {
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.co21 h1 {
+    color:var(--vert);
+    margin-bottom: 30px;
+}
+form {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    
+}
+.i111 {
+   
+    display: flex;
+    flex-direction: column;
+}
+.i112 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 30px;
+}
+.i112 input {
+    background:var(--vert);
+    color: white;
+    width: fit-content;
+    padding: 5px 10px;
+    border: 1px solid transparent;
+    transition: .3s;
+}
+.i112 input:hover {
+    color: var(--vert);
+    background: transparent;
+    border:  1px solid var(--vert);
+    transform: scale(1.1)
+}
+.i1121 {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    justify-content: center;
+    text-align: center;
+}
+input {
+    margin: 5px;
+    padding: 5px 10px;
+    border: 2px solid rgb(128, 128, 128, .2);
+    border-radius: 8px;
+    background: transparent;
+    transition: .3s;
+}
+input:hover {
+    border: 2px solid var(--vert);
+}
+label {
+    margin-left: 10px;
+}
+.co22 {
+    
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin: 8%;
+    text-align: center;
+}
+.cox {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    transition: .3s;
+}
+.cox:hover {
+    transform: scale(1.1);
+}
+.co22 h2 {
+    color: var(--vert);
+    font-size: 50px;
+    position: absolute;
+    top: 30px;
+}
+
+@media screen and (max-width: 1000px) {
+    .co2 {
+        grid-template-columns: 1fr;
+        width: fit-content;
+        padding: 0 10vw;
+    }
+    .co21 {
+        background: transparent;
+    }
+    .co22 {
+        display: none;
+    }
+    form {
+        width: 270px;
+    }
+} 

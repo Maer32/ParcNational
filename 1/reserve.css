@@ -1,0 +1,304 @@
+@font-face {
+    font-family: font;
+    src: url(Font/Poppins.ttf);
+}
+* {
+    font-family: font;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    
+}
+:root {
+    --vert:rgb(0, 193, 0);;  
+}
+body {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    
+}
+.back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+.back img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.div0 {
+    position: relative;
+    background: linear-gradient(white 50%, rgba(255, 255, 255, .85));
+    backdrop-filter: blur(5px);
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+h2 {
+    text-align: center;
+    position: absolute;
+    top: 20px;
+    font-size: 40px;
+    color: var(--vert);
+
+}
+form {
+    margin-top: 90px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    
+}
+.div1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    margin-bottom: 100px;
+    border-right: 1px solid black;
+    height: 100vh;
+}
+.div1 p {
+    font-size: 35px;
+}
+.date {
+    display: flex;
+    flex-direction: column;
+    margin: 15px;
+    margin-top: 100px;
+
+}
+.nbr {
+    display: flex;
+    flex-direction: column;
+    margin: 15px;
+} 
+.divb {
+    justify-content: center;
+    margin: 40px 0;
+}
+button, a {
+    padding: 8px 20px;
+    border-radius: 8px;
+    background: var(--vert);
+    color: white;
+    width: fit-content;
+    border: 1px solid transparent;
+    transition: .3s;
+    margin: 0px;
+}
+button:hover, a:hover {
+    transform: scale(1.02);
+    border: 1px solid var(--vert);
+    color: var(--vert);
+    background: transparent;
+}
+
+.div2 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    margin-bottom: 90px;
+    align-items: center;
+    border-right: 1px solid black;
+}
+.div2 p, .div3 p {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 50px;
+}
+.div22 {
+    height: 45px;
+}
+.div22 input {
+    width: 50px;
+    background: transparent;
+    
+}
+.div3 {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    align-items: center;
+}
+.div30 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.div30 input{
+    width: 50px;
+    background: transparent;
+}
+.div32 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    border-top: 1px solid black;
+    width: 300px;
+    padding-top: 20px;
+}
+.div32 p {
+    margin: 0;
+}
+.div32 select {
+    padding: 5px 10px;
+    background: transparent;
+    border-radius: 5px;
+    transition: .3s;
+}
+.div32 a {
+    margin: 20px 0;
+}
+
+
+input {
+   width: 150px;
+   padding: 5px 10px;
+   border: 1px solid rgb(168, 168, 168);
+   border-radius: 5px;
+   margin-top: 5px;
+   margin-bottom: 20px;
+   transition: .3s;
+   background: transparent;
+}
+input:hover {
+    color: var(--vert);
+    background: transparent;
+    border:  1px solid var(--vert);
+    transform: scale(1.1)
+}
+select:hover {
+    
+    background: transparent;
+    border:  1px solid var(--vert);
+    transform: scale(1.1)
+}
+label {
+    margin-right: 20px;
+}
+.div1 label {
+    font-size: 20px;
+}
+
+@media screen and (max-width: 1200px) {
+    body {
+        overflow-x: hidden;
+    }
+    h2 {
+        position: static;
+        font-size: 30px;
+        margin: 20px 20px;
+    }
+    form {
+        margin-top: 10px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(2, auto);
+    }
+    .div0 {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+    .div1, .div2, .div3 {
+        margin: unset;
+    }
+    .div1 {
+        height: auto;
+    }
+    .div2 {
+        height: auto;
+    }
+    .div2 p {
+        margin-bottom: 10px;
+    }
+    .div3 {
+        grid-column: span 2;
+    }
+    .div3 p {
+        margin-bottom: 10px;
+    }
+}
+@media screen and (max-width: 850px) {
+    h2 {
+        position: static;
+        font-size: 30px;
+        margin: 20px 20px;
+        margin-bottom: 10px;
+    }
+    .div1 p, .div2 p, .div3 p{
+        font-size: 28px;
+        margin: unset;
+        width: unset;
+        width: auto;
+    }
+    label {
+        font-size: 17px;
+    }
+    form {
+        margin-top: unset;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .div1, .div2, .div3 {
+        border: none;
+        margin: unset;
+        padding: unset;
+        height: auto;
+        align-items: center;
+    }
+    .date {
+        margin: 0px;
+        display: flex;
+        align-items: center;
+    }
+
+    .date2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .nbr {
+        display: flex;
+        align-items: center;
+    }
+    .div0 {
+        display: flex;
+        flex-direction: column;
+    }
+    label {
+        margin: 0;
+    }
+    
+}
+@media screen and (max-width: 540px) {
+    body {
+        transform: scale(.8);
+        margin: unset;
+        padding: unset;
+    }
+    h2 {
+        font-size: 25px;
+        margin: unset;
+        margin-bottom: 20px;
+    }
+    
+    .date2 {
+       flex-direction: column;
+    }
+}

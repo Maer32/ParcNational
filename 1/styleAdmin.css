@@ -1,0 +1,190 @@
+@font-face {
+    font-family: font;
+    src: url(Font/Poppins.ttf);
+}
+* {
+    font-family: font;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+#sec1 {
+    display: grid;
+    grid-template-columns: min-content auto;
+    width: auto;
+    height: 100vh;
+}
+.div1 {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 300px;
+    background: rgb(0, 0, 0, .1);
+    overflow: hidden;
+    transition: .2s;
+}
+.bar {
+    width: 60px;
+    transition: .2s;
+}
+.div11 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bar2 {
+    width: 0;
+    overflow: hidden;
+}
+.pdp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pdp svg {
+    margin: 10px 15px;
+}
+#svg1 {
+    object-fit: cover;
+    padding: 5px 10px;
+    
+}
+#svg1:hover {
+    fill: white;
+    background: grey;
+}
+.div12 ul li{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: .2s;
+}
+.activeli {
+    background: rgb(128, 128, 128, .7);
+    fill: white;
+    color: white;
+}
+.div121 {
+    padding: 10px 25px 10px 20px;
+}
+.div12 ul li:hover {
+    background: grey;
+    fill: white;
+    color: white;
+    transform: scale(1.1);
+}
+
+.divcont {
+    position: relative;
+    height: 100vh;
+    width: auto;
+}
+.div2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+#cont1 {
+    width: 100%;
+    height: 100%;
+}
+#cont2 {
+    width: 100%;
+    height: 100%;
+ 
+}
+#cont3 {
+    width: 100%;
+    height: 100%;
+    background: rgb(174, 255, 0, .1);
+}
+#cont4 {
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 42, 255, .1);
+}
+#cont5 {
+    width: 100%;
+    height: 100%;
+    background: rgb(255, 0, 128, .1);
+}
+#cont6 {
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 255, 234, .1);
+}
+#cont7 {
+    width: 100%;
+    height: 100%;
+    background: rgba(13, 20, 20, 0.1);
+}
+.div21 {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 5px 10px rgb(0, 0, 0, .2);
+}
+.div2 h2 {
+    margin: 20px;
+}
+.div22 {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    border-bottom: 1px solid rgb(0, 0, 0, .5);
+}
+.div22 .but {
+    background: grey;
+    color: white;
+}
+.div22 button {
+    box-sizing: border-box;
+    background: white;
+    border: 1px solid rgb(0, 0, 0, .3);
+    border-radius: 5px;
+    padding: 10px;
+    transition: .2s;
+}
+.div22 button:hover {
+    background: grey;
+    color: white;
+}
+.div22 span {
+    font-size: 20px;
+}
+.div23, .div24 {
+    width: 100%;
+
+}
+table {
+    margin: 10px 2%;
+    width: 96%;
+    border-collapse: collapse;
+
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+th {
+    background: rgb(128, 128, 128, .2);
+}
+.statut-attente {
+    background: rgb(255, 255, 0);
+}
+.statut-confirmee {
+    background: rgb(0, 251, 0);
+    color: rgb(0, 0, 0);
+}
+.statut-annulee {
+    background: red;
+    color: white;
+}
